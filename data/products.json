@@ -2548,5 +2548,10 @@
     "id": "YNMR",
     "category": "onboardactivities",
     "path": "/account/cruise-planner/category/onboardactivities/product/YNMR"
+  },
+  "shorex:Secrets of Cistern Cay UTV Adventure": {
+    "id": "Z2D7",
+    "category": "shorex",
+    "path": "/account/cruise-planner/category/shorex/product/Z2D7"
   }
 }
