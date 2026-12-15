@@ -2553,5 +2553,25 @@
     "id": "Z2D7",
     "category": "shorex",
     "path": "/account/cruise-planner/category/shorex/product/Z2D7"
+  },
+  "beverage:Acqua Panna Water Delivery (12 or 24 Bottles)": {
+    "id": "Z21O",
+    "category": "beverage",
+    "path": "/account/cruise-planner/category/beverage/product/Z21O"
+  },
+  "roomdelivery:Acqua Panna Water Delivery (12 or 24 Bottles)": {
+    "id": "Z21O",
+    "category": "roomdelivery",
+    "path": "/account/cruise-planner/category/roomdelivery/product/Z21O"
+  },
+  "onboardactivities:Spotlight Karaoke Private Room \u2014\u00a0Evening Slot": {
+    "id": "Y7P5",
+    "category": "onboardactivities",
+    "path": "/account/cruise-planner/category/onboardactivities/product/Y7P5"
+  },
+  "celebrations:Spotlight Karaoke Private Room \u2014\u00a0Evening Slot": {
+    "id": "Y7P5",
+    "category": "celebrations",
+    "path": "/account/cruise-planner/category/celebrations/product/Y7P5"
   }
 }
