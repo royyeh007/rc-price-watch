@@ -2573,5 +2573,60 @@
     "id": "Y7P5",
     "category": "celebrations",
     "path": "/account/cruise-planner/category/celebrations/product/Y7P5"
+  },
+  "roomdelivery:Royal Caribbean Cooler Bag - Water": {
+    "id": "Y3RM",
+    "category": "roomdelivery",
+    "path": "/account/cruise-planner/category/roomdelivery/product/Y3RM"
+  },
+  "roomdelivery:Royal Caribbean Cooler Bag -  Bud Light": {
+    "id": "Y3RP",
+    "category": "roomdelivery",
+    "path": "/account/cruise-planner/category/roomdelivery/product/Y3RP"
+  },
+  "roomdelivery:Royal Caribbean Cooler Bag - Truly Hard Seltzer": {
+    "id": "Y3RQ",
+    "category": "roomdelivery",
+    "path": "/account/cruise-planner/category/roomdelivery/product/Y3RQ"
+  },
+  "roomdelivery:Royal Caribbean Cooler Bag - Coca Cola": {
+    "id": "Y3RN",
+    "category": "roomdelivery",
+    "path": "/account/cruise-planner/category/roomdelivery/product/Y3RN"
+  },
+  "roomdelivery:Royal Caribbean Cooler Bag - Diet Coke": {
+    "id": "Y3RO",
+    "category": "roomdelivery",
+    "path": "/account/cruise-planner/category/roomdelivery/product/Y3RO"
+  },
+  "roomdelivery:Royal Caribbean Cooler Bag with Heineken 0.0": {
+    "id": "YN3V",
+    "category": "roomdelivery",
+    "path": "/account/cruise-planner/category/roomdelivery/product/YN3V"
+  },
+  "roomdelivery:Royal Caribbean Mesh Beach Cooler Bag \u2013 Blind Tiger": {
+    "id": "YOJ1",
+    "category": "roomdelivery",
+    "path": "/account/cruise-planner/category/roomdelivery/product/YOJ1"
+  },
+  "roomdelivery:Royal Caribbean Mesh Beach Cooler Bag \u2013 Sam Adams 0.0 Non-Alcoholic Beer": {
+    "id": "YOJ3",
+    "category": "roomdelivery",
+    "path": "/account/cruise-planner/category/roomdelivery/product/YOJ3"
+  },
+  "roomdelivery:Royal Caribbean Mesh Beach Cooler Bag \u2013 Water": {
+    "id": "YOJ0",
+    "category": "roomdelivery",
+    "path": "/account/cruise-planner/category/roomdelivery/product/YOJ0"
+  },
+  "roomdelivery:Royal Caribbean Mesh Beach Cooler Bag \u2013 Miller Lite": {
+    "id": "YOJ2",
+    "category": "roomdelivery",
+    "path": "/account/cruise-planner/category/roomdelivery/product/YOJ2"
+  },
+  "roomdelivery:Royal Caribbean Mesh Beach Cooler Bag \u2013 Truly": {
+    "id": "YOJ4",
+    "category": "roomdelivery",
+    "path": "/account/cruise-planner/category/roomdelivery/product/YOJ4"
   }
 }
