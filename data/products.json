@@ -2628,5 +2628,10 @@
     "id": "YOJ4",
     "category": "roomdelivery",
     "path": "/account/cruise-planner/category/roomdelivery/product/YOJ4"
+  },
+  "shorex:Xrail Adventure to Jade Cavern and Beach Break": {
+    "id": "YOEC",
+    "category": "shorex",
+    "path": "/account/cruise-planner/category/shorex/product/YOEC"
   }
 }
